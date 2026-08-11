@@ -1,0 +1,3 @@
+{"nombre":"Elena","apellido":"Suárez","email":"elena.importada@email.com","telefono":"+541111111111","codigo_pais":"AR","ciudad":"Rosario","tipo_cliente":"VIP"}
+{"nombre":"Mario","apellido":"Paz","email":"mario.importado@email.com","telefono":"+56222222222","codigo_pais":"CL","ciudad":"Santiago","tipo_cliente":"Corporativo"}
+{"nombre":"Sin","apellido":"Pais","email":"sinpais@email.com","telefono":"123","codigo_pais":"ZZ","ciudad":"X","tipo_cliente":"Minorista"}

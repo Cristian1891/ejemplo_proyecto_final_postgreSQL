@@ -1,0 +1,5 @@
+codigo_producto,nombre_producto,categoria,precio_texto,stock_texto,descripcion
+IMP-101,Monitor 27 pulgadas,Electrónica,299.90,15,Monitor de prueba
+IMP-102,Escritorio regulable,Hogar,450.00,8,Escritorio de prueba
+IMP-102,Duplicado,Hogar,450.00,8,Fila duplicada
+IMP-103,Precio inválido,Electrónica,XYZ,5,Fila inválida

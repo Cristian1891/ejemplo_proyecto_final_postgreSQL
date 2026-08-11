@@ -1,0 +1,15 @@
+2026-08-10 19:45:52 -03 LOG:  el sistema de bases de datos fue apagado en 2026-08-10 19:45:50 -03
+2026-08-10 19:50:52 -03 LOG:  empezando checkpoint: time
+2026-08-10 19:50:52 -03 LOG:  checkpoint completo: escritos 0 búfers (0.0%); escritos 3 búfers SLRU; 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.002 s, sync=0.002 s, total=0.016 s; archivos sincronizados=2, más largo=0.002 s, promedio=0.001 s; distancia=0 kB, estimación=0 kB; lsn=0/8000270, lsn de redo=0/8000218
+2026-08-10 20:20:52 -03 LOG:  empezando checkpoint: time
+2026-08-10 20:20:54 -03 LOG:  checkpoint completo: escritos 17 búfers (0.1%); escritos 1 búfers SLRU; 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=1.864 s, sync=0.024 s, total=1.902 s; archivos sincronizados=15, más largo=0.006 s, promedio=0.002 s; distancia=93 kB, estimación=93 kB; lsn=0/80176A8, lsn de redo=0/8017650
+2026-08-10 20:34:29 -03 LOG:  empezando checkpoint: force wait
+2026-08-10 20:34:29 -03 LOG:  checkpoint completo: escritos 0 búfers (0.0%); escritos 0 búfers SLRU; 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.001 s, sync=0.001 s, total=0.011 s; archivos sincronizados=0, más largo=0.000 s, promedio=0.000 s; distancia=16290 kB, estimación=16290 kB; lsn=0/9000080, lsn de redo=0/9000028
+2026-08-10 20:34:29 -03 WARNING:  abortando el backup porque el proceso servidor terminó antes de que pg_backup_stop fuera invocada
+2026-08-10 20:34:29 -03 ERROR:  se requieren sumarizaciones de WAL en el timeline 1 desde 0/7000028 hasta 0/9000028, pero las sumarizaciones en ese timeline y rango de LSN están incompletos
+2026-08-10 20:34:29 -03 DETALLE:  El primer LSN sin sumarización en este rango es 0/7000028.
+2026-08-10 20:34:29 -03 SENTENCIA:  BASE_BACKUP ( INCREMENTAL,  LABEL 'pg_basebackup base backup',  PROGRESS,  WAIT 0,  MANIFEST 'yes',  TARGET 'client')
+2026-08-10 20:37:53 -03 LOG:  empezando checkpoint: immediate force wait
+2026-08-10 20:37:53 -03 LOG:  checkpoint completo: escritos 2 búfers (0.0%); escritos 0 búfers SLRU; 0 archivos WAL añadidos, 0 eliminados, 1 reciclados; write=0.002 s, sync=0.004 s, total=0.018 s; archivos sincronizados=2, más largo=0.003 s, promedio=0.002 s; distancia=13 kB, estimación=14662 kB; lsn=0/9003868, lsn de redo=0/9003810
+2026-08-10 20:42:10 -03 LOG:  empezando checkpoint: force wait
+2026-08-10 20:44:09 -03 LOG:  checkpoint completo: escritos 1086 búfers (6.6%); escritos 1 búfers SLRU; 0 archivos WAL añadidos, 0 eliminados, 1 reciclados; write=118.563 s, sync=0.456 s, total=119.030 s; archivos sincronizados=397, más largo=0.006 s, promedio=0.002 s; distancia=16370 kB, estimación=16370 kB; lsn=0/A0000B8, lsn de redo=0/A000028
